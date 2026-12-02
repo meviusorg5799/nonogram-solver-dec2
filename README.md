@@ -35,4 +35,22 @@ best-effort grid of the correct shape is written.
 
 ## Practice results
 
-(to be filled after local grading)
+Local grade (`makefun grade-local`, process driver): **score 1,000,000** —
+all 10 practice instances solved, 1,000 points each:
+
+| Instance | Size | Points |
+|----------|------|--------|
+| i001 | 22×17 | 1000 |
+| i002 | 23×20 | 1000 |
+| i003 | 30×24 | 1000 |
+| i004 | 26×21 | 1000 |
+| i005 | 44×43 | 1000 |
+| i006 | 49×40 | 1000 |
+| i007 | 61×66 | 1000 |
+| i008 | 60×67 | 1000 |
+| i009 | 65×69 | 1000 |
+| i010 | 65×68 | 1000 |
+
+Wall time: 12.4 s and 12.7 s for the two grading executions (60 s budget).
+Two runs produce byte-identical output (L1 regrade reproduced byte for byte).
+Repo size: 24,424 bytes over 3 files.
