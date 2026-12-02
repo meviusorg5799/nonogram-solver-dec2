@@ -466,9 +466,9 @@ function solvePuzzle(puz, budget, workObj) {
 // hard puzzle from starving the rest of the set; a global cap keeps the whole
 // set inside its wall on a slower machine. Puzzles past the global cap still
 // get a small budget for a best-effort answer in format.
-const PER_PUZZLE_CAP = 150000;
-const GLOBAL_CAP = 550000;
-const MIN_BUDGET = 20000;
+const PER_PUZZLE_CAP = 140000;
+const GLOBAL_CAP = 480000;
+const MIN_BUDGET = 8000;
 
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
